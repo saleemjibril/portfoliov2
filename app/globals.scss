@@ -571,6 +571,12 @@ img {
   padding: clamp(64px, 8vw, 120px) clamp(16px, 4vw, 56px);
   transition: background 0.3s ease, color 0.3s ease;
 
+  // On mobile, blend into the rest of the site instead of the cream block.
+  @media (max-width: $phone) {
+    --projects-bg: var(--surface);
+    --projects-ink: var(--text);
+  }
+
   &__heading {
     font-family: var(--font-anton), sans-serif;
     font-size: clamp(56px, 12vw, 168px);
