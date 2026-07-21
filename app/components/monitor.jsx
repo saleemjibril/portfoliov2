@@ -196,7 +196,7 @@ export default async function Monitor() {
             excited to see where it takes me.
           </p>
           <p className="card__text card__text--muted">
-            Also into: frontend animation, football, and music.
+            Also into: frontend animation, and football.
           </p>
         </Reveal>
       </div>
