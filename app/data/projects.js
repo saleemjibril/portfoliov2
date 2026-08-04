@@ -196,7 +196,7 @@ export const projects = [
     slug: "inside-the-hive",
     name: "INSIDE THE HIVE",
     plainName: "Inside The Hive",
-    url: "https://www.insidethehive.com/",
+    url: "https://www.insidethehive.org/",
     seed: "sj-insidethehive",
     hero: "https://res.cloudinary.com/thewebplug/image/upload/v1784589362/Screenshot_2026-07-21_at_00.15.19_mj0zti.png",
     blurb: "Web3 podcast & media hub",
