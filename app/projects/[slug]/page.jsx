@@ -64,7 +64,7 @@ export default async function ProjectPage({ params }) {
                 </div>
               )}
             </dl>
-            <VisitBadge url={project.url} />
+            {project.url ? <VisitBadge url={project.url} /> : null}
           </Reveal>
 
           <Reveal className="project-page__hero" delay={140}>
