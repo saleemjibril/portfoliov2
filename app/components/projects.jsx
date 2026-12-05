@@ -7,7 +7,7 @@ import Reveal from "./reveal";
 import VisitBadge from "./visitBadge";
 import { visibleProjects } from "../data/projects";
 
-const typeFilters = ["All", "Mobile Apps", "Web App", "Websites"];
+const typeFilters = ["All", "Mobile Apps", "Web App", "Websites", "WordPress"];
 const sectorFilters = ["Sustainability", "Finance", "Agriculture", "Web3"];
 
 export default function Projects() {

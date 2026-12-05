@@ -45,10 +45,12 @@ export default async function ProjectPage({ params }) {
 
           <Reveal className="project-page__meta" delay={80}>
             <dl className="project-page__facts">
-              <div>
-                <dt>Timeline</dt>
-                <dd>{project.period}</dd>
-              </div>
+              {project.period && (
+                <div>
+                  <dt>Timeline</dt>
+                  <dd>{project.period}</dd>
+                </div>
+              )}
               <div>
                 <dt>Role</dt>
                 <dd>{project.role}</dd>
