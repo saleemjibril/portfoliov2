@@ -71,7 +71,7 @@ export default async function Monitor() {
       <Reveal as="header" className="monitor__intro">
         <p className="monitor__eyebrow">Software Engineer — 4+ years</p>
         <h1 className="monitor__heading">
-          Hey, I&apos;m Saleem Jibril. I build scalable apps for fintech, agriculture, sustainability, blockchain, and more.
+          Hey, I&apos;m Saleem Jibril. I build scalable software for fintech, agriculture, sustainability, blockchain, and more.
         </h1>
         <p className="monitor__worked">
           <span className="monitor__worked-label">Worked at:</span>{" "}
