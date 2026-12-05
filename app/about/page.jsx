@@ -19,7 +19,7 @@ const experience = [
   {
     role: "WordPress Developer",
     company: "Freelance",
-    type: "Contract · Trinidad & Tobago, Nigeria, United States",
+    type: "Contract · United States, Nigeria",
     bullets: [
       "Built and launched WordPress websites for nine clients across food manufacturing, fashion retail, auto parts, logistics, glass fabrication, startup investment, and legal services.",
       "Developed WooCommerce stores with multi-currency pricing (NGN/USD), points and rewards, a store wallet, refer-a-friend referrals with AutomateWoo, and purchasable e-gift cards.",
