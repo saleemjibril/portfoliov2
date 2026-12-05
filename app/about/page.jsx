@@ -5,7 +5,7 @@ import Reveal from "../components/reveal";
 export const metadata = {
   title: "About — Saleem Jibril",
   description:
-    "Software Engineer with 4 years of experience building high-performance, scalable web applications across fintech, blockchain, sustainability, and agriculture sectors.",
+    "Software Engineer with 4 years of experience building high-performance, scalable web applications and WordPress websites across fintech, blockchain, sustainability, agriculture, e-commerce, and professional services.",
 };
 
 const links = [
@@ -16,6 +16,18 @@ const links = [
 ];
 
 const experience = [
+  {
+    role: "WordPress Developer",
+    company: "Freelance",
+    type: "Contract · Trinidad & Tobago, Nigeria, United States",
+    bullets: [
+      "Built and launched WordPress websites for nine clients across food manufacturing, fashion retail, auto parts, logistics, glass fabrication, startup investment, and legal services.",
+      "Developed WooCommerce stores with multi-currency pricing (NGN/USD), points and rewards, a store wallet, refer-a-friend referrals with AutomateWoo, and purchasable e-gift cards.",
+      "Replaced standard checkout with request-a-quote flows for B2B catalogues, and added live AJAX product search (FiboSearch) and vehicle-make product filtering.",
+      "Modelled custom post types and taxonomies with JetEngine to power dynamic product catalogues and project portfolios filterable by service and client.",
+      "Built custom Elementor Pro themes, child themes, and templates; set up lead and quote forms with Gravity Forms and MetForm; tuned performance and tracking with WP Rocket and PixelYourSite.",
+    ],
+  },
   {
     role: "Lead Fullstack Engineer",
     company: "TracTrac",
@@ -95,6 +107,25 @@ const experience = [
       "Built a real-time chat application using Firebase that enabled buyers and sellers to exchange information, including images and videos.",
     ],
   },
+];
+
+const wordpressSkills = [
+  "WordPress",
+  "WooCommerce",
+  "Elementor Pro",
+  "Custom Themes & Child Themes",
+  "JetEngine (Custom Post Types & Taxonomies)",
+  "WPBakery",
+  "Slider Revolution",
+  "Gravity Forms",
+  "MetForm",
+  "FiboSearch",
+  "AutomateWoo",
+  "Multi-Currency Stores",
+  "Request-a-Quote Flows",
+  "WP Rocket",
+  "PixelYourSite",
+  "Site Performance Optimization",
 ];
 
 const technicalSkills = [
@@ -184,8 +215,9 @@ export default function AboutPage() {
             </h1>
             <p className="about-page__profile">
               Software Engineer with 4 years of experience building
-              high-performance, scalable web applications across fintech,
-              blockchain, sustainability, and agriculture sectors. Strong
+              high-performance, scalable web applications and WordPress
+              websites across fintech, blockchain, sustainability,
+              agriculture, e-commerce, and professional services. Strong
               background in distributed systems, end-to-end and unit testing,
               code reviews, architectural design, and collaborating with
               distributed teams to solve complex business problems with
@@ -212,19 +244,23 @@ export default function AboutPage() {
               {experience.map((job) => (
                 <li key={`${job.company}-${job.role}`}>
                   <div className="about-page__job-when">
-                    <span>{job.period}</span>
+                    {job.period && <span>{job.period}</span>}
                     <span className="about-page__job-type">{job.type}</span>
                   </div>
                   <div className="about-page__job-what">
                     <h3>{job.role}</h3>
-                    <a
-                      className="about-page__job-company"
-                      href={job.companyUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      {job.company} <span aria-hidden="true">↗</span>
-                    </a>
+                    {job.companyUrl ? (
+                      <a
+                        className="about-page__job-company"
+                        href={job.companyUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        {job.company} <span aria-hidden="true">↗</span>
+                      </a>
+                    ) : (
+                      <span className="about-page__job-company">{job.company}</span>
+                    )}
                     <ul className="about-page__job-bullets">
                       {job.bullets.map((bullet) => (
                         <li key={bullet}>{bullet}</li>
@@ -232,6 +268,15 @@ export default function AboutPage() {
                     </ul>
                   </div>
                 </li>
+              ))}
+            </ul>
+          </Reveal>
+
+          <Reveal as="section" className="about-page__section">
+            <h2>WoRDPRESS SKILLS</h2>
+            <ul className="about-page__chips">
+              {wordpressSkills.map((skill) => (
+                <li key={skill}>{skill}</li>
               ))}
             </ul>
           </Reveal>

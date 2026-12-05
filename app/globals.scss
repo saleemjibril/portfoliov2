@@ -1497,6 +1497,15 @@ img {
     &:hover {
       color: var(--text);
     }
+
+    // Plain text (no company link): no link affordance.
+    &:not(a) {
+      text-decoration: none;
+
+      &:hover {
+        color: var(--muted);
+      }
+    }
   }
 
   &__job-bullets {
