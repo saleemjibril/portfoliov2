@@ -118,8 +118,12 @@ img {
 // ---------------------------------------------
 .landing {
   background: var(--surface);
-  min-height: 100vh;
   padding: 0 clamp(16px, 4vw, 56px) 72px;
+
+  // Full-screen only when the Monitor's cards grid is rendered.
+  &:has(.monitor__grid) {
+    min-height: 100vh;
+  }
   transition: background 0.3s ease;
 
   @media (max-width: $phone) {
